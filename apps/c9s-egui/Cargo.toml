@@ -15,7 +15,7 @@ tokio = { workspace = true }
 zeroize = { workspace = true }
 
 [dev-dependencies]
-egui_kittest = "0.37"
+egui_kittest = "0.38"
 tempfile = "3"
 
 [lints.rust]
